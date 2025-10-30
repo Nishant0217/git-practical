@@ -1,0 +1,1 @@
+ echo "Feature: add a feature file"  feature.txt
